@@ -26,10 +26,10 @@
 ---
 
 ## Repository Structure
-``text
-├── src/          # Java source files (Main, Patient, OPDManager, TriageComparator)
-├── docs/         # Design documents, flowcharts, and presentation slides
-├── data/         # Sample patient records and test input files
-├── results/      # Execution screenshots and console output logs
-├── reports/      # Phase-wise and final project reports
-└── README.md     # Project documentation and setup guide
+text
+ src/          # Java source files (Main, Patient, OPDManager, TriageComparator)
+ docs/         # Design documents, flowcharts, and presentation slides
+ data/         # Sample patient records and test input files
+ results/      # Execution screenshots and console output logs
+ reports/      # Phase-wise and final project reports
+ README.md     # Project documentation and setup guide
